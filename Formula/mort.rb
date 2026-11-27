@@ -1,8 +1,8 @@
 class Mort < Formula
   desc "Watch long-running jobs and say when they die, stall or finish"
   homepage "https://github.com/mesubash/mort"
-  url "https://github.com/mesubash/mort/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "c0d8180ce654382171c0a40b9d9127a6518033a8c8bbe01329852188afe4f3b2"
+  url "https://github.com/mesubash/mort/archive/refs/tags/v0.3.2.tar.gz"
+  sha256 "d51f92c04de17ffc2802fd792b0a0bc18bcfb767978b56eb49c777d92654056b"
   license "MIT"
 
   depends_on "python@3.14"
